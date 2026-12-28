@@ -1,0 +1,1 @@
+const search=document.querySelector('#search');const cards=[...document.querySelectorAll('.lesson')];search.addEventListener('input',()=>{const q=search.value.trim().toLowerCase();let n=0;for(const card of cards){card.hidden=!card.dataset.search.includes(q);if(!card.hidden)n++;}document.querySelector('#count').textContent=`${n} tutorial${n===1?'':'s'}`;});
